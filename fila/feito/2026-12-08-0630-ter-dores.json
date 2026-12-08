@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-08-0630-ter-dores",
+  "publicar_em": "2026-12-08T06:30-03:00",
+  "tipo": "carrossel",
+  "serie": "ter-dores",
+  "tentativas": 1,
+  "quando": "2026-12-08T09:30:39+00:00",
+  "status": "publicado",
+  "media_id": "18118668497076322",
+  "link": "https://www.instagram.com/p/DgrsA-vILEV/",
+  "colaboradores": [
+    "igorandreosi"
+  ],
+  "midias": [
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796651273/01.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796651273/02.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796651273/03.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796651273/04.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796651273/05.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796651273/06.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796651273/07.jpg"
+  ],
+  "story": {
+    "media_id": "17918343024479881",
+    "link": "https://www.instagram.com/stories/peergroupclub/4047522492780073257",
+    "marcados": [
+      "igorandreosi"
+    ]
+  }
+}
