@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-11-2000-video-20h",
+  "publicar_em": "2026-12-11T20:00-03:00",
+  "tipo": "reels",
+  "serie": "video-20h",
+  "tentativas": 1,
+  "quando": "2026-12-11T23:00:32+00:00",
+  "status": "publicado",
+  "media_id": "18121966592031158",
+  "link": "https://www.instagram.com/reel/Dg03GN7hKy2/",
+  "colaboradores": [
+    "igorandreosi"
+  ],
+  "midias": [
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-10/midia-1796946958.mp4"
+  ],
+  "story": {
+    "media_id": "17920108152508492",
+    "link": "https://www.instagram.com/stories/peergroupclub/4050104713079010302",
+    "marcados": [
+      "igorandreosi"
+    ]
+  }
+}
