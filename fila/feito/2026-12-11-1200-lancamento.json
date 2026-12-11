@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-11-1200-lancamento",
+  "publicar_em": "2026-12-11T12:00-03:00",
+  "tipo": "imagem",
+  "serie": "lancamento",
+  "tentativas": 1,
+  "quando": "2026-12-11T15:00:31+00:00",
+  "status": "publicado",
+  "media_id": "18151529725572535",
+  "link": "https://www.instagram.com/p/Dg0AFV7l7qn/",
+  "colaboradores": [
+    "igorandreosi"
+  ],
+  "midias": [
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-08/imagem-1796720937/01.jpg"
+  ],
+  "story": {
+    "media_id": "18128176912939553",
+    "link": "https://www.instagram.com/stories/peergroupclub/4049862552385457409",
+    "marcados": [
+      "igorandreosi"
+    ]
+  }
+}
