@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-12-0630-sab-candidatura",
+  "publicar_em": "2026-12-12T06:30-03:00",
+  "tipo": "carrossel",
+  "serie": "sab-candidatura",
+  "tentativas": 1,
+  "quando": "2026-12-12T09:30:23+00:00",
+  "status": "publicado",
+  "media_id": "18140696453505879",
+  "link": "https://www.instagram.com/p/Dg1_JnegFD2/",
+  "colaboradores": [
+    "igorandreosi"
+  ],
+  "midias": [
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-10/carrossel-1796947346/01.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-10/carrossel-1796947346/02.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-10/carrossel-1796947346/03.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-10/carrossel-1796947346/04.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-10/carrossel-1796947346/05.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-10/carrossel-1796947346/06.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-10/carrossel-1796947346/07.jpg"
+  ],
+  "story": {
+    "media_id": "18117413576151230",
+    "link": "https://www.instagram.com/stories/peergroupclub/4050421259706600053",
+    "marcados": [
+      "igorandreosi"
+    ]
+  }
+}
