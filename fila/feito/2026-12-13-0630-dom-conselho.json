@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-13-0630-dom-conselho",
+  "publicar_em": "2026-12-13T06:30-03:00",
+  "tipo": "carrossel",
+  "serie": "dom-conselho",
+  "tentativas": 1,
+  "quando": "2026-12-13T09:30:23+00:00",
+  "status": "publicado",
+  "media_id": "17909495424352563",
+  "link": "https://www.instagram.com/p/Dg4j9mOnxnS/",
+  "colaboradores": [
+    "igorandreosi"
+  ],
+  "midias": [
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796652237/01.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796652237/02.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796652237/03.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796652237/04.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796652237/05.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796652237/06.jpg",
+    "https://raw.githubusercontent.com/igorandreosi-droid/peerclub-instagram-midia/main/posts/2026-12-07/carrossel-1796652237/07.jpg"
+  ],
+  "story": {
+    "media_id": "18379067671301249",
+    "link": "https://www.instagram.com/stories/peergroupclub/4051146136597652443",
+    "marcados": [
+      "igorandreosi"
+    ]
+  }
+}
